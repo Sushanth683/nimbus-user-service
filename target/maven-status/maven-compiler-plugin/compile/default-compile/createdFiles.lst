@@ -1,0 +1,4 @@
+com/nimbus/user/user/entity/User.class
+com/nimbus/user/user/service/UserService.class
+com/nimbus/user/UserServiceApplication.class
+com/nimbus/user/user/repository/UserRepository.class
